@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SBA | Summer Basketball Association</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#0a0a0a;
+--panel:#111;
+--accent:#ff6a00;
+--text:#f2f2f2;
+--muted:#aaa;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:var(--bg);
+color:var(--text);
+padding:16px;
+line-height:1.5;
+}
+
+/* grid background */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(255,106,0,0.05) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,106,0,0.05) 1px, transparent 1px);
+background-size:70px 70px;
+z-index:-1;
+}
+
+/* header */
+
+header{
+text-align:center;
+margin-bottom:30px;
+}
+
+.logo{
+font-family:Orbitron;
+font-size:30px;
+color:var(--accent);
+margin-bottom:6px;
+}
+
+.tag{
+font-size:13px;
+color:var(--muted);
+}
+
+/* layout */
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:var(--panel);
+padding:24px;
+border-radius:12px;
+border:1px solid #222;
+margin-bottom:20px;
+}
+
+.card h2{
+font-family:Orbitron;
+color:var(--accent);
+margin-bottom:10px;
+}
+
+/* join buttons desktop */
+
+.join-options{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+justify-content:center;
+margin-top:15px;
+}
+
+.join-options button{
+background:#222;
+border:2px solid var(--accent);
+color:var(--accent);
+padding:14px 20px;
+font-weight:700;
+border-radius:6px;
+cursor:pointer;
+transition:.2s;
+}
+
+.join-options button:hover{
+background:#111;
+color:white;
+box-shadow:0 0 14px rgba(255,106,0,.7);
+transform:scale(1.05);
+}
+
+/* mobile join buttons */
+
+.mobile-join{
+display:none;
+flex-direction:column;
+gap:10px;
+margin-top:15px;
+}
+
+.mobile-join button{
+width:100%;
+padding:12px;
+background:#222;
+border:2px solid var(--accent);
+color:var(--accent);
+font-weight:700;
+border-radius:8px;
+cursor:pointer;
+}
+
+.mobile-join button:hover{
+background:#111;
+color:white;
+box-shadow:0 0 12px rgba(255,106,0,.7);
+}
+
+/* contact */
+
+.contact{
+text-align:center;
+margin-top:20px;
+}
+
+.contact a{
+display:inline-block;
+margin:6px;
+padding:10px 14px;
+border:2px solid var(--accent);
+border-radius:6px;
+text-decoration:none;
+color:var(--accent);
+font-weight:600;
+transition:.2s;
+}
+
+.contact a:hover{
+background:#111;
+color:white;
+box-shadow:0 0 10px rgba(255,106,0,.7);
+}
+
+/* disclaimer */
+
+.disclaimer{
+margin-top:25px;
+background:#0f0f0f;
+padding:15px;
+border-left:4px solid var(--accent);
+font-size:12px;
+color:#bbb;
+border-radius:6px;
+}
+
+/* footer */
+
+footer{
+text-align:center;
+margin-top:25px;
+font-size:12px;
+color:#666;
+}
+
+/* mobile rules */
+
+@media(max-width:600px){
+
+.join-options{
+display:none;
+}
+
+.mobile-join{
+display:flex;
+}
+
+body{
+padding:10px;
+}
+
+.logo{
+font-size:24px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🏀 SUMMER BASKETBALL ASSOCIATION</div>
+
+<div class="tag">Friendly Community Basketball League</div>
+<div class="tag">Players • Teams • Fans • Community</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Join the SBA League</h2>
+
+<p>
+The Summer Basketball Association (SBA) is a friendly community basketball league designed to bring players,
+fans, and organizers together through exciting local basketball games.
+</p>
+
+<p>
+Anyone passionate about basketball can join the community as a player, help organize games,
+support the league, or simply connect with other basketball fans.
+</p>
+
+<div class="join-options">
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=Join SBA Organizer'">
+League Organizer
+</button>
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=Register SBA Player'">
+Player Registration
+</button>
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=SBA Sponsor'">
+Support / Sponsor
+</button>
+
+<button onclick="window.location.href='https://chat.whatsapp.com/LuPcbYKs2my64UsmfEdtjC'">
+Join Community
+</button>
+
+</div>
+
+<div class="mobile-join">
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=Join SBA Organizer'">
+🏀 League Organizer
+</button>
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=Register SBA Player'">
+🎽 Player Registration
+</button>
+
+<button onclick="window.location.href='https://wa.me/250788307235?text=SBA Sponsor'">
+🤝 Support / Sponsor
+</button>
+
+<button onclick="window.location.href='https://chat.whatsapp.com/LuPcbYKs2my64UsmfEdtjC'">
+💬 Join Community
+</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>About SBA</h2>
+
+<p>
+SBA aims to create a fun and organized basketball environment where local players
+can compete, improve their skills, and enjoy the game while building a strong
+basketball community.
+</p>
+
+<p>
+The league focuses on sportsmanship, teamwork, and bringing people together through basketball.
+</p>
+
+</div>
+
+<div class="contact">
+
+<a href="https://wa.me/250788307235">Contact via WhatsApp</a>
+
+<a href="https://chat.whatsapp.com/LuPcbYKs2my64UsmfEdtjC">Join SBA WhatsApp Community</a>
+
+</div>
+
+<div class="disclaimer">
+
+<strong>Disclaimer:</strong><br><br>
+
+The Summer Basketball Association (SBA) is a community sports initiative created
+for recreational basketball activities and community engagement.
+
+Participation in the league is voluntary and intended for sports, entertainment,
+and community development.
+
+SBA does not represent a professional sports federation, financial institution,
+or investment platform.
+
+</div>
+
+<footer>
+© 2026 Summer Basketball Association
+</footer>
+
+</div>
+
+</body>
+</html>
